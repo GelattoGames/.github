@@ -2,9 +2,9 @@
 
 <img src="https://gelattogames.vercel.app/assets/gelattogames-ice-logo.png" alt="GelattoGames" width="520" />
 
-### Ideias grandes. Mundos maiores.
+### Portfólio de projetos da GelattoGames
 
-Estúdio brasileiro de jogos, experiências digitais e tecnologia criativa.
+Jogos e projetos em Godot, Roblox Studio e Skyrim Special Edition.
 
 [![Site oficial](https://img.shields.io/badge/site-gelattogames.vercel.app-28d9ff?style=for-the-badge&logo=vercel&logoColor=0b0d15)](https://gelattogames.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-GelattoGames-171923?style=for-the-badge&logo=github)](https://github.com/GelattoGames)
@@ -15,18 +15,17 @@ Estúdio brasileiro de jogos, experiências digitais e tecnologia criativa.
 
 ---
 
-## Universos em construção
+## Projetos conferidos nos arquivos locais
 
-- **Crakieland 0.5** — roguelite urbano em desenvolvimento com Godot.
-- **McDonald’s Fishing** — uma experiência de pesca no Roblox.
-- **Restaurant Empire** — jogo de gestão e restaurante no Roblox.
-- **Skyrim RP** — roleplay em desenvolvimento.
-- **Gelatto Lab** — experimentação com inteligência artificial e novas ideias.
+- **Crakieland (NOIAS) 0.5.0** — roguelite urbano em Godot 4.3.
+- **Dead Shift: Dezombifier** — projeto Godot 4.7; o README também usa o nome Corre Zumbi.
+- **Restaurant Empire** — projeto de gestão para Roblox Studio; a documentação do pacote PC/mobile registra publicação pendente para aquela entrega.
+- **Skyrim RP Brasil** — roleplay multiplayer para Skyrim Special Edition, com SkyMP, launcher, HUD, site e API.
 
 O portfólio é público; o código do site e dos jogos fica em repositórios privados.
 
-## O estúdio
+## Tecnologias encontradas
 
-Juntamos desenvolvimento, design e curiosidade para transformar ideias em experiências que dão vontade de ficar. De mundos de jogo a novas formas de criar, gostamos de tirar projetos do papel e fazê-los ganhar vida.
+Os arquivos identificam projetos Godot/GDScript, Roblox Studio/Luau e Skyrim Special Edition/SkyMP. Os códigos ficam em repositórios privados; esta página apresenta apenas o portfólio público.
 
 **Quer conhecer nosso trabalho?** [Visite o site](https://gelattogames.vercel.app) ou [explore nossos repositórios](https://github.com/GelattoGames).
