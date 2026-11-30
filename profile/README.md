@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/GelattoGames/website/main/assets/gelattogames-ice-logo.png" alt="GelattoGames" width="520" />
+<img src="https://gelattogames.vercel.app/assets/gelattogames-ice-logo.png" alt="GelattoGames" width="520" />
 
 ### Ideias grandes. Mundos maiores.
 
