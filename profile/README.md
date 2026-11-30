@@ -23,7 +23,7 @@ Estúdio brasileiro de jogos, experiências digitais e tecnologia criativa.
 - **Skyrim RP** — roleplay em desenvolvimento.
 - **Gelatto Lab** — experimentação com inteligência artificial e novas ideias.
 
-O portfólio é público; o código-fonte dos jogos fica em repositório privado.
+O portfólio é público; o código do site e dos jogos fica em repositórios privados.
 
 ## O estúdio
 
