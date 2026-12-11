@@ -1,31 +1,26 @@
 <div align="center">
-
-<img src="https://gelattogames.vercel.app/assets/gelattogames-ice-logo.png" alt="GelattoGames" width="520" />
-
-### Portfólio de projetos da GelattoGames
-
-Jogos e projetos em Godot, Roblox Studio e Skyrim Special Edition.
-
-[![Site oficial](https://img.shields.io/badge/site-gelattogames.vercel.app-28d9ff?style=for-the-badge&logo=vercel&logoColor=0b0d15)](https://gelattogames.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-GelattoGames-171923?style=for-the-badge&logo=github)](https://github.com/GelattoGames)
-[![Instagram](https://img.shields.io/badge/Instagram-@gelattogames-28d9ff?style=for-the-badge&logo=instagram&logoColor=0b0d15)](https://www.instagram.com/gelattogames/)
-[![YouTube](https://img.shields.io/badge/YouTube-@gelattogames-28d9ff?style=for-the-badge&logo=youtube&logoColor=0b0d15)](https://www.youtube.com/@gelattogames)
-
+  <a href="https://gelattogames.vercel.app/">
+    <img src="https://gelattogames.vercel.app/assets/gelattogames-emblem.webp" width="136" height="136" alt="Emblema GelattoGames">
+  </a>
+  <h1>GelattoGames</h1>
+  <p>Estúdio de jogos em Godot, Roblox Studio e Skyrim Special Edition.</p>
+  <p>
+    <a href="https://gelattogames.vercel.app/">Site oficial</a> ·
+    <a href="https://www.instagram.com/gelattogames/">Instagram</a> ·
+    <a href="https://www.youtube.com/@gelattogames">YouTube</a>
+  </p>
 </div>
 
----
+## Nossos jogos
 
-## Projetos conferidos nos arquivos locais
+[![Arte de Crakieland (NOIAS)](https://gelattogames.vercel.app/assets/crakieland-cover.webp)](https://gelattogames.vercel.app/#crakieland)
 
-- **Crakieland (NOIAS) 0.5.0** — roguelite urbano em Godot 4.3.
-- **Dead Shift: Dezombifier** — projeto Godot 4.7; o README também usa o nome Corre Zumbi.
-- **Restaurant Empire** — projeto de gestão para Roblox Studio; a documentação do pacote PC/mobile registra publicação pendente para aquela entrega.
-- **Skyrim RP Brasil** — roleplay multiplayer para Skyrim Special Edition, com SkyMP, launcher, HUD, site e API.
+**[Crakieland (NOIAS)](https://gelattogames.vercel.app/#crakieland)** · Roguelite urbano em Godot 4.3, versão 0.5.0. Do Refúgio à Zona Zero, enfrente os NOWIAS e tente extrair a Pedra Zero.
 
-O portfólio é público; o código do site e dos jogos fica em repositórios privados.
+**[Dead Shift: Dezombifier](https://gelattogames.vercel.app/#dead-shift)** · Sobrevivência em Godot 4.7. Um entregador procura seis baterias e precisa ativar a antena do Posto Tropical e defender a área até o resgate.
 
-## Tecnologias encontradas
+**[Restaurant Empire](https://gelattogames.vercel.app/#restaurant-empire)** · Simulação de gestão no Roblox Studio. Organize a cozinha, coordene a equipe e amplie seu restaurante.
 
-Os arquivos identificam projetos Godot/GDScript, Roblox Studio/Luau e Skyrim Special Edition/SkyMP. Os códigos ficam em repositórios privados; esta página apresenta apenas o portfólio público.
+**[Skyrim RP Brasil](https://gelattogames.vercel.app/#skyrim-rp)** · Roleplay multiplayer para Skyrim Special Edition com SkyMP, launcher e interface de jogo própria.
 
-**Quer conhecer nosso trabalho?** [Visite o site](https://gelattogames.vercel.app) ou [explore nossos repositórios](https://github.com/GelattoGames).
+A página da organização reúne o portfólio público da GelattoGames. O código do site e dos jogos fica em repositórios privados.
